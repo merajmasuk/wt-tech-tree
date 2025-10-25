@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    { "id": "m2", "title": "M2A4", "rank": 1, "col": 0, "br": 1.0 },
+    { "id": "m3", "title": "M3 Stuart", "rank": 1, "col": 1, "br": 2.0 },
+    { "id": "m22", "title": "M22", "rank": 1, "col": 2, "br": 2.0 },
+
+
+    { "id": "m5", "title": "M5A1", "rank": 2, "col": 0, "br": 2.7 },
+    { "id": "m24", "title": "M24", "rank": 2, "col": 1, "br": 3.7 },
+
+
+    { "id": "m18", "title": "M18 GMC", "rank": 3, "col": 0, "br": 6.0 },
+    { "id": "m44", "title": "M44", "rank": 3, "col": 1, "br": 4.0 }
+  ],
+  "edges": [
+    { "from": "m2", "to": "m5" },
+    { "from": "m3", "to": "m5" },
+    { "from": "m22", "to": "m24" },
+    { "from": "m5", "to": "m18" },
+    { "from": "m24", "to": "m44" }
+  ]
+}
