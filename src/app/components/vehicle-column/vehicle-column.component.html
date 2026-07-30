@@ -1,0 +1,11 @@
+<div class="column">
+  <ng-container *ngFor="let v of vehicles; let last = last">
+    <app-vehicle-card [vehicle]="v" [gameMode]="gameMode"></app-vehicle-card>
+    <div class="arrow" *ngIf="!last">
+      <svg viewBox="0 0 24 100" preserveAspectRatio="none">
+        <line x1="12" y1="0" x2="12" y2="78" class="arrow-shaft" />
+        <polygon points="4,72 20,72 12,100" class="arrow-head" />
+      </svg>
+    </div>
+  </ng-container>
+</div>

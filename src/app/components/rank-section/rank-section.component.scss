@@ -1,0 +1,31 @@
+.rank-row {
+  border-top: 1px solid #1c2b39;
+  padding: 12px 16px;
+}
+
+.rank-label {
+  color: #8fa2b3;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.lanes {
+  display: flex;
+  gap: 24px;
+}
+
+.research-lanes {
+  display: flex;
+  gap: 18px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.premium-lane {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding-left: 24px;
+  border-left: 1px solid #1c2b39;
+  min-width: 400px;
+}

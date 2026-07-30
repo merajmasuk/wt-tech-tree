@@ -1,0 +1,68 @@
+[
+  { "id": "m2a4",   "name": "M2A4",   "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M2A4",   "br": {"arcade":1.0,"realistic":1.0,"simulator":1.0}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 0 },
+  { "id": "m3stuart", "name": "M3 Stuart", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M3+Stuart", "br": {"arcade":2.0,"realistic":2.0,"simulator":2.0}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 0, "requires": "m2a4" },
+  { "id": "m3a1stuart", "name": "M3A1 Stuart", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M3A1", "br": {"arcade":2.3,"realistic":2.3,"simulator":2.3}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 0, "requires": "m3stuart" },
+
+  { "id": "m2medium", "name": "M2 Medium", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M2", "br": {"arcade":1.3,"realistic":1.3,"simulator":1.3}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 1 },
+
+  { "id": "m3gmc",  "name": "M3 GMC", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M3+GMC",  "br": {"arcade":1.7,"realistic":1.7,"simulator":1.7}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 2 },
+
+  { "id": "m13mgmc","name": "M13 MGMC", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M13+MGMC", "br": {"arcade":1.7,"realistic":1.7,"simulator":1.7}, "rank": 1, "nationId": "usa", "vehicleClass": "researchable", "column": 3 },
+
+  { "id": "m5a1",   "name": "M5A1",   "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M5A1",   "br": {"arcade":2.7,"realistic":2.7,"simulator":2.7}, "rank": 2, "nationId": "usa", "vehicleClass": "researchable", "column": 0 },
+  { "id": "m3lee",  "name": "M3 Lee", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M3+Lee",  "br": {"arcade":2.7,"realistic":2.7,"simulator":2.7}, "rank": 2, "nationId": "usa", "vehicleClass": "researchable", "column": 1 },
+  { "id": "m4a1", "name": "M4A1 Sherman", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M4A1", "br": {"arcade":3.0,"realistic":3.0,"simulator":3.0}, "rank": 2, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m3lee" },
+  { "id": "m10gmc", "name": "M10 GMC", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M10+GMC", "br": {"arcade":3.3,"realistic":3.3,"simulator":3.3}, "rank": 2, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m3gmc" },
+  { "id": "m19mgmc","name": "M19 GMC", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M19+GMC", "br": {"arcade":3.3,"realistic":3.3,"simulator":3.3}, "rank": 2, "nationId": "usa", "vehicleClass": "researchable", "column": 3, "requires": "m13mgmc" },
+
+  { "id": "m24chaffee", "name": "M24 Chaffee", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M24", "br": {"arcade":3.7,"realistic":3.7,"simulator":3.7}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 0, "requires": "m5a1" },
+  { "id": "m4a376", "name": "M4A3 (76)", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M4A3+76", "br": {"arcade":4.7,"realistic":4.7,"simulator":4.7}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m4a1" },
+  { "id": "m26pershing", "name": "M26 Pershing", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M26", "br": {"arcade":5.3,"realistic":5.3,"simulator":5.3}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m4a376" },
+  { "id": "m18hellcat", "name": "M18 Hellcat", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M18", "br": {"arcade":4.7,"realistic":4.7,"simulator":4.7}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m10gmc" },
+  { "id": "m36jackson", "name": "M36 Jackson", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M36", "br": {"arcade":5.3,"realistic":5.3,"simulator":5.3}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m18hellcat" },
+  { "id": "m42duster", "name": "M42 Duster", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M42", "br": {"arcade":4.7,"realistic":4.7,"simulator":4.7}, "rank": 3, "nationId": "usa", "vehicleClass": "researchable", "column": 3, "requires": "m19mgmc" },
+
+  { "id": "m41walker", "name": "M41 Walker Bulldog", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M41", "br": {"arcade":6.3,"realistic":6.3,"simulator":6.3}, "rank": 4, "nationId": "usa", "vehicleClass": "researchable", "column": 0, "requires": "m24chaffee" },
+  { "id": "m46patton", "name": "M46 Patton", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M46", "br": {"arcade":6.3,"realistic":6.3,"simulator":6.3}, "rank": 4, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m26pershing" },
+  { "id": "m47patton", "name": "M47 Patton", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M47", "br": {"arcade":6.7,"realistic":6.7,"simulator":6.7}, "rank": 4, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m46patton" },
+  { "id": "m56scorpion", "name": "M56 Scorpion", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M56", "br": {"arcade":5.7,"realistic":5.7,"simulator":5.7}, "rank": 4, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m36jackson" },
+  { "id": "m50ontos", "name": "M50 Ontos", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M50+Ontos", "br": {"arcade":6.3,"realistic":6.3,"simulator":6.3}, "rank": 4, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m56scorpion" },
+
+  { "id": "m41a1", "name": "M41A1", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M41A1", "br": {"arcade":6.7,"realistic":6.7,"simulator":6.7}, "rank": 5, "nationId": "usa", "vehicleClass": "researchable", "column": 0, "requires": "m41walker" },
+  { "id": "m48a1", "name": "M48A1", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M48A1", "br": {"arcade":7.0,"realistic":7.0,"simulator":7.0}, "rank": 5, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m47patton" },
+  { "id": "m48a2", "name": "M48A2", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M48A2", "br": {"arcade":7.3,"realistic":7.3,"simulator":7.3}, "rank": 5, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m48a1" },
+  { "id": "xm551sheridan", "name": "XM551 Sheridan", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=Sheridan", "br": {"arcade":7.7,"realistic":7.7,"simulator":7.7}, "rank": 5, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m50ontos" },
+  { "id": "m247sgtyork", "name": "M247 Sgt. York", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=Sgt+York", "br": {"arcade":7.3,"realistic":7.3,"simulator":7.3}, "rank": 5, "nationId": "usa", "vehicleClass": "researchable", "column": 3, "requires": "m42duster" },
+
+  { "id": "m60", "name": "M60", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M60", "br": {"arcade":8.0,"realistic":8.0,"simulator":8.0}, "rank": 6, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m48a2" },
+  { "id": "m60a1", "name": "M60A1", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M60A1", "br": {"arcade":8.3,"realistic":8.3,"simulator":8.3}, "rank": 6, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m60" },
+  { "id": "m163cvvges", "name": "M163", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M163", "br": {"arcade":7.7,"realistic":7.7,"simulator":7.7}, "rank": 6, "nationId": "usa", "vehicleClass": "researchable", "column": 3, "requires": "m247sgtyork" },
+  { "id": "m901itv", "name": "M901 ITV", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M901+ITV", "br": {"arcade":8.0,"realistic":8.0,"simulator":8.0}, "rank": 6, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "xm551sheridan" },
+
+  { "id": "m60a2", "name": "M60A2", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M60A2", "br": {"arcade":8.7,"realistic":8.7,"simulator":8.7}, "rank": 7, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m60a1" },
+  { "id": "m1abrams", "name": "M1 Abrams", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M1+Abrams", "br": {"arcade":9.0,"realistic":9.0,"simulator":9.0}, "rank": 7, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m60a2" },
+  { "id": "m6linebacker", "name": "M6 Linebacker", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=Linebacker", "br": {"arcade":8.3,"realistic":8.3,"simulator":8.3}, "rank": 7, "nationId": "usa", "vehicleClass": "researchable", "column": 3, "requires": "m163cvvges" },
+
+  { "id": "m1a1abrams", "name": "M1A1 Abrams", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M1A1", "br": {"arcade":9.7,"realistic":10.3,"simulator":10.3}, "rank": 8, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m1abrams" },
+  { "id": "m1a2abrams", "name": "M1A2 Abrams", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M1A2", "br": {"arcade":10.7,"realistic":11.3,"simulator":11.3}, "rank": 8, "nationId": "usa", "vehicleClass": "researchable", "column": 1, "requires": "m1a1abrams" },
+  { "id": "m1134atgm", "name": "M1134 ATGM Stryker", "imageUrl": "https://placehold.co/60x40/2d4459/e8edf2?text=M1134", "br": {"arcade":9.0,"realistic":9.3,"simulator":9.3}, "rank": 8, "nationId": "usa", "vehicleClass": "researchable", "column": 2, "requires": "m901itv" },
+
+  { "id": "m2a4_1stad", "name": "M2A4 (1st Arm.Div.)", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M2A4", "br": {"arcade":1.0,"realistic":1.0,"simulator":1.0}, "rank": 1, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+  { "id": "m3a1usmc_p", "name": "M3A1 (USMC)", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M3A1+USMC", "br": {"arcade":2.3,"realistic":2.3,"simulator":2.3}, "rank": 1, "nationId": "usa", "vehicleClass": "premium", "column": 1 },
+
+  { "id": "grant_p", "name": "Grant I", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=Grant+I", "br": {"arcade":2.7,"realistic":2.7,"simulator":2.7}, "rank": 2, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+  { "id": "m5a1td_p", "name": "M5A1 TD", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M5A1+TD", "br": {"arcade":2.7,"realistic":2.7,"simulator":2.7}, "rank": 2, "nationId": "usa", "vehicleClass": "premium", "column": 1 },
+
+  { "id": "supersherman_p", "name": "M50 Super Sherman", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=Super+Sherman", "br": {"arcade":4.3,"realistic":4.3,"simulator":4.3}, "rank": 3, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+  { "id": "t26e1_p", "name": "T26E1-1", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=T26E1-1", "br": {"arcade":5.7,"realistic":5.7,"simulator":5.7}, "rank": 3, "nationId": "usa", "vehicleClass": "premium", "column": 1 },
+
+  { "id": "t34flame_p", "name": "T34 (FL10)", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=T34+FL10", "br": {"arcade":6.3,"realistic":6.3,"simulator":6.3}, "rank": 4, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+
+  { "id": "t54e1_p", "name": "T54E1", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=T54E1", "br": {"arcade":7.3,"realistic":7.3,"simulator":7.3}, "rank": 5, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+
+  { "id": "m48a5patonpz_p", "name": "M48A5 PATTON", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M48A5", "br": {"arcade":8.0,"realistic":8.0,"simulator":8.0}, "rank": 6, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+
+  { "id": "m60a1rise_p", "name": "M60A1 RISE (P)", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M60A1+RISE", "br": {"arcade":8.7,"realistic":8.7,"simulator":8.7}, "rank": 7, "nationId": "usa", "vehicleClass": "premium", "column": 0 },
+
+  { "id": "m1kvt_p", "name": "M1 KVT", "imageUrl": "https://placehold.co/60x40/59492c/e8edf2?text=M1+KVT", "br": {"arcade":9.0,"realistic":9.0,"simulator":9.0}, "rank": 8, "nationId": "usa", "vehicleClass": "premium", "column": 0 }
+]

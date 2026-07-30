@@ -1,0 +1,13 @@
+.mode-select {
+  background: #1c2b39;
+  color: #e8edf2;
+  border: 1px solid #33495f;
+  border-radius: 3px;
+  padding: 6px 10px;
+  font-size: 13px;
+  cursor: pointer;
+
+  &:focus {
+    outline: 1px solid #4a90d9;
+  }
+}

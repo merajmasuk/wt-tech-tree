@@ -1,0 +1,21 @@
+<div class="rank-row">
+  <div class="rank-label">{{ rankGroup.label }}</div>
+
+  <div class="lanes">
+    <div class="research-lanes">
+      <app-vehicle-column
+        *ngFor="let col of rankGroup.researchColumns"
+        [vehicles]="col"
+        [gameMode]="gameMode">
+      </app-vehicle-column>
+    </div>
+
+    <div class="premium-lane">
+      <app-vehicle-card
+        *ngFor="let v of rankGroup.premium"
+        [vehicle]="v"
+        [gameMode]="gameMode">
+      </app-vehicle-card>
+    </div>
+  </div>
+</div>

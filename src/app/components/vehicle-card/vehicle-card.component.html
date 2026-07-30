@@ -1,0 +1,9 @@
+<div class="card" [class.premium]="vehicle.vehicleClass === 'premium'" (click)="selected.emit(vehicle)">
+  <div class="thumb">
+    <img [src]="vehicle.imageUrl" [alt]="vehicle.name" onerror="this.style.display='none'" />
+  </div>
+  <div class="info">
+    <span class="name">{{ vehicle.name }}</span>
+    <span class="br">{{ activeBr.toFixed(1) }}</span>
+  </div>
+</div>

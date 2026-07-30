@@ -1,0 +1,9 @@
+<div class="tabs">
+  <button
+    *ngFor="let n of nations"
+    class="tab"
+    [class.active]="n.id === selectedNationId"
+    (click)="nationSelected.emit(n.id)">
+    {{ n.name }}
+  </button>
+</div>

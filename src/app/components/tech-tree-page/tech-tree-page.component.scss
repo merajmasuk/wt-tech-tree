@@ -1,0 +1,24 @@
+.page {
+  background: #16222e;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.columns-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #1c2b39;
+  color: #c3d2df;
+  font-size: 13px;
+
+  span:last-child {
+    margin-right: 10%;
+  }
+}
+
+.loading {
+  padding: 24px;
+  color: #8fa2b3;
+}

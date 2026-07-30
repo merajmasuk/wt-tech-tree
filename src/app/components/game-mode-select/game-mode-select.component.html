@@ -1,0 +1,3 @@
+<select class="mode-select" [value]="selectedMode" (change)="onChange($event)">
+    <option *ngFor="let m of modes" [value]="m.value">{{ m.label }}</option>
+</select>

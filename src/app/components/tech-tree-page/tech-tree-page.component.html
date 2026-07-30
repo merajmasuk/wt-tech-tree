@@ -1,0 +1,19 @@
+<div class="page">
+    <app-nation-tabs
+            [nations]="nations"
+            [selectedNationId]="selectedNationId"
+            (nationSelected)="onNationSelected($event)">
+    </app-nation-tabs>
+
+    <div class="columns-header">
+        <span>Researchable vehicles</span>
+        <app-game-mode-select [selectedMode]="gameMode" (modeChanged)="onGameModeChanged($event)"></app-game-mode-select>
+        <span>Premium vehicles</span>
+    </div>
+
+    <div *ngIf="loading" class="loading">Loading...</div>
+
+    <ng-container *ngIf="techTree as tree">
+        <app-rank-section *ngFor="let rank of tree.ranks" [rankGroup]="rank" [gameMode]="gameMode"></app-rank-section>
+    </ng-container>
+</div>
